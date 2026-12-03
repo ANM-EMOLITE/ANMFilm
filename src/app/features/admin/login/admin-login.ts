@@ -12,7 +12,7 @@ import { UiButton, UiIcon, UiSpinner } from '@shared/ui';
     <main class="wrap">
       <form class="card box" (ngSubmit)="submit()">
         <div class="head">
-          <span class="logo"><ui-icon name="shield" [size]="22" /></span>
+          <img class="logo" src="logo.webp" alt="Anime Emolite" />
           <h1>Quản trị Anime<b>Stream</b></h1>
           <p class="text-muted">Đăng nhập để đồng bộ và quản lý danh mục phim.</p>
         </div>
@@ -50,10 +50,7 @@ import { UiButton, UiIcon, UiSpinner } from '@shared/ui';
     .wrap { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; }
     .box { width: min(400px, 100%); padding: 32px 28px; display: grid; gap: 18px; box-shadow: var(--shadow-lg); }
     .head { display: grid; justify-items: center; gap: 8px; text-align: center; margin-bottom: 4px; }
-    .logo {
-      display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px;
-      background: var(--accent-gradient); color: #fff; box-shadow: 0 8px 22px rgb(255 92 138 / .35);
-    }
+    .logo { width: 80px; height: 80px; object-fit: contain; }
     h1 {
       font-size: 20px; font-weight: 600;
       b { font-weight: 800; background: var(--accent-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }

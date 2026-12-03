@@ -17,7 +17,7 @@ interface NavItem {
   template: `
     <aside class="side">
       <a class="brand" routerLink="/admin">
-        <span class="logo"><ui-icon name="shield" [size]="16" /></span>
+        <img class="logo" src="logo.webp" alt="Anime Emolite" />
         <span>Admin<b>Stream</b></span>
       </a>
 
@@ -53,7 +53,7 @@ interface NavItem {
       display: flex; align-items: center; gap: 10px; padding: 0 8px; text-decoration: none; font-size: 16px;
       b { font-weight: 800; background: var(--accent-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
     }
-    .logo { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--accent-gradient); color: #fff; }
+    .logo { width: 48px; height: 48px; object-fit: contain; }
     nav { display: grid; gap: 4px; }
     nav a {
       display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: var(--radius-sm);
