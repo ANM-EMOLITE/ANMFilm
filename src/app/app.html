@@ -3,7 +3,7 @@
     <div class="container bar">
       <a class="brand" routerLink="/" aria-label="Trang chủ">
         <img class="logo" src="logo.webp" alt="Anime Emolite" />
-        <span class="brand-text">Anime<b>Stream</b></span>
+        <span class="brand-text">Anime<b>Emolite</b></span>
       </a>
 
       <nav class="nav">
@@ -13,6 +13,18 @@
       </nav>
 
       <app-search-box class="search" />
+
+      @if (auth.isLoggedIn()) {
+        <a class="account" routerLink="/account" title="Tài khoản của tôi">
+          <ui-icon name="user" [size]="16" />
+          <span class="account-name">{{ accountName() }}</span>
+        </a>
+      } @else {
+        <a class="account login" routerLink="/login">
+          <ui-icon name="user" [size]="16" />
+          <span class="account-name">Đăng nhập</span>
+        </a>
+      }
     </div>
   </header>
 }
@@ -24,7 +36,7 @@
 @if (!isAdmin()) {
   <footer class="footer">
     <div class="container">
-      <span class="brand-text">Anime<b>Stream</b></span>
+      <span class="brand-text">Anime<b>Emolite</b></span>
       <span class="text-muted">Phím tắt <kbd>/</kbd> để tìm kiếm</span>
     </div>
   </footer>

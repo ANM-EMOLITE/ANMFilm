@@ -18,7 +18,7 @@ interface NavItem {
     <aside class="side">
       <a class="brand" routerLink="/admin">
         <img class="logo" src="logo.webp" alt="Anime Emolite" />
-        <span>Admin<b>Stream</b></span>
+        <span>Anime<b>Emolite</b></span>
       </a>
 
       <nav>
